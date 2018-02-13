@@ -1,4 +1,3 @@
-# install
 ## gradle
 ### repo
 ```groovy
