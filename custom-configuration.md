@@ -1,5 +1,4 @@
 
-# custom configuration
 It is possible to apply a custom configuration and configure the clients to your needs. 
 If you construct your own config you have to provide the `target` property
 or use `TrafficsoftClients.config(clazz, baseUrl, basicAuth)` method. e.g.
