@@ -1,5 +1,3 @@
-# usage
-
 ## constructing clients
 Construct a new client for the various services to access different parts of the AMV Trafficsoft API.
 
