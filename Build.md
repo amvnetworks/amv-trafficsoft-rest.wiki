@@ -1,4 +1,4 @@
-
+To build the project simply execute the `build` gradle task:
 ```bash
 ./gradlew clean build
 ```
