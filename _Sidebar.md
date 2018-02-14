@@ -1,7 +1,8 @@
-## Getting Started
+### Getting Started
 * [Install][install]
 * [Usage][usage]
 * [Examples][examples]
+### Advanced
 * [Custom Configuration][custom-configuration]
 
 [install]: https://github.com/amvnetworks/amv-trafficsoft-rest/wiki/install
