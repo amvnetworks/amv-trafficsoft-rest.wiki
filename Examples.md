@@ -1,12 +1,12 @@
-## code examples
+## Code Examples
 Take a look at the [test/](amv-trafficsoft-rest-client/src/test/java/org/amv/trafficsoft/rest/client/) directory 
 as a good way of getting started and a quick overview of the key client features and concepts.
 
-## demo application
+## Demo Application
 See [amv-trafficsoft-restclient-demo](https://github.com/amvnetworks/amv-trafficsoft-restclient-demo) repository for a
 simple demo application with [Spring Boot](https://projects.spring.io/spring-boot/).
 
-## spring boot integration
+## Spring Boot Integration
 If you are using [Spring Boot](https://projects.spring.io/spring-boot/) you can make use of its auto-configuration feature by including
 `amv-trafficsoft-rest-client-spring-boot-starter` module in your application.
 
