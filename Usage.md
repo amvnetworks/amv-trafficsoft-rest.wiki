@@ -1,4 +1,4 @@
-## constructing clients
+## Constructing Clients
 Construct a new client for the various services to access different parts of the AMV Trafficsoft API.
 
 ### xfcd
@@ -38,12 +38,12 @@ AsgRegisterClient asgRegisterClient = TrafficsoftClients.asgRegister(baseUrl, ba
 // ...
 ```
 
-## execution
+## Execution
 Every method returns a [HystrixCommand](https://netflix.github.io/Hystrix/javadoc/index.html?com/netflix/hystrix/HystrixCommand.html) 
 which is essentially a blocking command but provides non-blocking execution if used with `toObservable()`. 
 See [Hystrix wiki](https://github.com/Netflix/Hystrix/wiki/How-it-Works#flow2) for more information.
 
-### non-blocking
+### Non-blocking
 Used for asynchronous execution of a request with a callback by subscribing to the Observable.
 ```java
 long contractId = 42;
@@ -64,7 +64,7 @@ myAsgRegisterClient.getOems(contractId)
 // ...
 ```
 
-### blocking
+### Blocking
 Used for synchronous execution of requests.
 ```java
 long contractId = 42;
