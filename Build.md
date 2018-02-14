@@ -11,7 +11,7 @@ e.g. `findbugs`, `checkstyle`, `javadoc` - tasks which results are not essential
 
 ### Create A Release
 ```bash
-./gradlew final -Prelease.scope=patch
+./gradlew final -Prelease.scope=patch|minor|major
 ```
 
 
