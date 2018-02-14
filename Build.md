@@ -1,5 +1,4 @@
 
-## Build
 ```bash
 ./gradlew clean build
 ```
